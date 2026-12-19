@@ -3,6 +3,7 @@
 <img src="https://file.garden/aoEFqwZH1zU2wS9J/b207d1aa14b45ed85d1a9d38ae970bfc.jpg" width="310" height="100%"> <br>
 ke(nn)y autistic boygirl she/him <br> 
 lover of south park & the backrooms <br>
+90% offtab or making ponies :) <br>
 <details><summary>my ships </summary>
 kenman cartters bunny timjim style kyman <br>
 creek &  variations of them (kenjorine, <br>
