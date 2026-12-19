@@ -11,4 +11,4 @@ mysterchaos, superwonder & genderswap) <br>
 <img src="https://file.garden/aoEFqwZH1zU2wS9J/4894c6f1137678579c213a1f5723dece.jpg" width="310" height="100%">
 </details>
 </table> 
-![](https://komarev.com/ghpvc/?username=cartters)
+<img src="https://views-counter.vercel.app/badge?pageId=cartters&leftColor=a30000&rightColor=00d1a7&type=total&label=%E2%99%A1&style=none" alt="Views Counter">
