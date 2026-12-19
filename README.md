@@ -11,4 +11,4 @@ mysterchaos, superwonder & genderswap) <br>
 <img src="https://file.garden/aoEFqwZH1zU2wS9J/4894c6f1137678579c213a1f5723dece.jpg" width="310" height="100%">
 </details>
 </table> 
-![Views Counter](https://views-counter.vercel.app/badge?pageId=Kumara2mahe%2FViews-Counter&leftColor=400000&rightColor=ff8080&type=unique&sessionExpire=60&label=Visitors&style=upper)
+<img src="https://views-counter.vercel.app/badge?pageId=Kumara2mahe%2FViews-Counter" alt="Views Counter">
